@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">汉字 <span>Swap</span></div>
+    <label class="switch" title="Turn swapping on or off"><input type="checkbox" id="enabled"><span></span></label>
+  </header>
+
+  <section class="stats">
+    <div><b id="week">–</b><small>week</small></div>
+    <div><b id="unlocked">–</b><small>words live</small></div>
+    <div><b id="onpage">–</b><small>on this page</small></div>
+  </section>
+  <div class="bar"><div id="barfill"></div></div>
+  <p class="muted" id="progress"></p>
+
+  <h2>This week's new words</h2>
+  <ul id="newwords"></ul>
+
+  <h2>Settings</h2>
+  <div class="field"><label for="perWeek">New words per week</label>
+    <select id="perWeek"><option>10</option><option>20</option><option>30</option><option>50</option><option>80</option><option>120</option></select></div>
+  <div class="field"><label for="maxLevel">Up to HSK 3.0 level</label>
+    <select id="maxLevel"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+  <div class="field"><label for="density">Swap how much</label>
+    <select id="density"><option value="100">Every match</option><option value="60">About 60%</option><option value="30">About 30%</option></select></div>
+  <div class="field"><label for="showPinyin">Pinyin above words</label><input type="checkbox" id="showPinyin"></div>
+
+  <div class="buttons">
+    <button id="boost">+10 words now</button>
+    <button id="pause">Pause on this site</button>
+  </div>
+  <div class="buttons">
+    <button id="dub" class="primary">🎬 Open Dubbing Studio</button>
+  </div>
+  <p class="muted" id="hiddenInfo"></p>
+  <p class="muted small">Changes apply when you reload the page. Hover a swapped word for pinyin and meaning; click it to hear it.</p>
+  <script src="words.js"></script>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

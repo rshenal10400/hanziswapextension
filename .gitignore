@@ -1,0 +1,4 @@
+complete-hsk-vocabulary/
+tools/words.json
+__pycache__/
+*.zip

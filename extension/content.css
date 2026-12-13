@@ -1,0 +1,14 @@
+.hzs { cursor: help; border-bottom: 1px dotted rgba(200, 30, 30, .55); font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; ruby-position: over; }
+.hzs rt { font-size: 0.55em; opacity: .7; font-family: system-ui, sans-serif; letter-spacing: 0; }
+.hzs.hzs-l2 { border-bottom-color: rgba(30, 110, 200, .6); }
+.hzs.hzs-l3 { border-bottom-color: rgba(20, 150, 90, .6); }
+#hzs-tip { all: initial; display: none; position: fixed; z-index: 2147483647; width: 250px; padding: 12px 14px;
+  background: #1d1d1f; color: #f5f5f7; border-radius: 10px; box-shadow: 0 8px 28px rgba(0,0,0,.35);
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+#hzs-tip .hzs-big { font: 600 30px/1.2 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+#hzs-tip .hzs-py { font-size: 16px; color: #ffb3a7; margin: 2px 0 6px; }
+#hzs-tip .hzs-en { font-size: 14px; }
+#hzs-tip .hzs-orig { font-size: 11px; color: #a1a1a6; margin-top: 6px; }
+#hzs-tip .hzs-row { display: flex; gap: 6px; margin-top: 10px; }
+#hzs-tip button { all: unset; cursor: pointer; font: 12px system-ui, sans-serif; padding: 5px 9px; border-radius: 6px; background: #3a3a3c; color: #fff; }
+#hzs-tip button:hover { background: #c8372d; }
