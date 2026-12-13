@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>配音室 · Dubbing Studio</title>
+<link rel="stylesheet" href="dub.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<header>
+  <h1>配音室 <span>Dubbing Studio</span></h1>
+  <div class="loaders">
+    <label class="btn">🎞 Load video<input type="file" id="videoFile" accept="video/*" hidden></label>
+    <label class="btn">💬 Load Chinese subtitles (.srt / .vtt)<input type="file" id="subFile" accept=".srt,.vtt,text/vtt" hidden></label>
+  </div>
+</header>
+
+<main>
+  <section class="stage">
+    <div id="drop" class="drop">
+      <video id="video" playsinline></video>
+      <div id="dropHint">Drop a short Chinese clip here (a cartoon scene works best), or use <b>Load video</b>.</div>
+      <div id="countdown"></div>
+      <div id="recDot">● REC</div>
+    </div>
+
+    <div id="current" class="current">
+      <div id="curPinyin" class="cur-py"></div>
+      <div id="curText" class="cur-zh">Pick or add a line →</div>
+    </div>
+
+    <div class="transport">
+      <button id="setA" title="Set loop start to current time">[ A</button>
+      <span id="range" class="range">0:00.0 – 0:00.0</span>
+      <button id="setB" title="Set loop end to current time">B ]</button>
+      <select id="speed" title="Playback speed">
+        <option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="shadow"> Shadow mode (headphones: original plays quietly while you record)</label>
+    </div>
+
+    <div class="modes">
+      <button id="listen" class="mode">▶ Listen <kbd>Space</kbd></button>
+      <button id="record" class="mode rec">🎙 Dub it <kbd>R</kbd></button>
+      <button id="playTake" class="mode">▶ My take <kbd>P</kbd></button>
+      <button id="compare" class="mode">⇄ Original then me <kbd>C</kbd></button>
+    </div>
+    <p id="status" class="status">Load a clip to start.</p>
+  </section>
+
+  <aside>
+    <div class="aside-head">
+      <h2>Lines</h2>
+      <button id="addLine" title="Add a line using the current A–B range">+ Add line from A–B</button>
+    </div>
+    <ol id="lines"></ol>
+
+    <h2>Takes for this line</h2>
+    <div id="reps" class="reps"></div>
+    <ul id="takes"></ul>
+
+    <details class="help">
+      <summary>How to use it</summary>
+      <ol>
+        <li>Load a 20–60 second clip. Cartoons are ideal because the speech is clear and slow.</li>
+        <li>If you have Chinese subtitles, load them and every line appears on the right. Otherwise, set <b>A</b> and <b>B</b> around a line, then use <b>+ Add line</b> and type what they say.</li>
+        <li>For each line: <b>Listen</b> 3–5 times, then <b>Dub it</b>. The original sound is muted and you voice the character in time with the picture.</li>
+        <li><b>Original then me</b> plays both back to back, so you can hear the tone differences.</li>
+        <li>Go through every line, then do the whole scene in one run (set A at the start, B at the end).</li>
+      </ol>
+      <p>Your takes only exist on this page until you close it. Use ⬇ to keep one.</p>
+    </details>
+  </aside>
+</main>
+
+<script src="pinyin.js"></script>
+<script src="dub.js"></script>
+</body>
+</html>

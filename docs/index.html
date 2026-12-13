@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汉字 Swap: learn HSK 3.0 Chinese while you browse</title>
+<meta name="description" content="A Chrome extension that swaps English words for the Chinese you're learning (HSK 3.0, levels 1–3), plus a dubbing studio.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--red:#c8372d;--ink:#1d1d1f;--mute:#6e6e73;--line:#e7e3da;--bg:#fbfaf7}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+header{padding:56px 0 28px}
+.logo{display:flex;align-items:center;gap:14px}.logo img{width:56px;height:56px;border-radius:12px}
+h1{font:800 44px/1.1 "PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;margin:0}h1 span{color:var(--red)}
+.lead{font-size:20px;color:#3a3a3c;max-width:640px;margin:18px 0 26px}
+.demo{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;font:19px/2.1 Georgia,serif;box-shadow:0 8px 28px rgba(0,0,0,.05)}
+ruby{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;border-bottom:1px dotted var(--red)}rt{font:11px system-ui,sans-serif;color:#888}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}.btn:hover{transform:translateY(-1px)}
+.small{color:var(--mute);font-size:14px}
+section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 12px}
+ol li{margin:6px 0}code{background:#f1eee7;padding:2px 6px;border-radius:5px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}.card b{display:block;margin-bottom:4px}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px}a{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><img src="icon.png" alt=""><h1>汉字 <span>Swap</span></h1></div>
+  <p class="lead">Learn HSK 3.0 Chinese while you read the web. A few English words become Chinese each week, so your normal browsing turns into vocabulary review.</p>
+  <div class="demo">
+    <ruby>昨天<rt>zuótiān</rt></ruby> <ruby>我<rt>wǒ</rt></ruby> <ruby>去<rt>qù</rt></ruby> to the <ruby>图书馆<rt>túshūguǎn</rt></ruby> with my <ruby>朋友<rt>péngyou</rt></ruby>. The <ruby>房间<rt>fángjiān</rt></ruby> was <ruby>很<rt>hěn</rt></ruby> <ruby>冷<rt>lěng</rt></ruby>, so we <ruby>吃<rt>chī</rt></ruby> noodles at a <ruby>饭店<rt>fàndiàn</rt></ruby>.
+  </div>
+  <div class="btns">
+    <a class="btn primary" href="hanzi-swap.zip" download>⬇ Download the extension (.zip)</a>
+    <a class="btn" href="studio/">🎬 Open the Dubbing Studio</a>
+    <a class="btn" href="https://github.com/rshenal10400/hanziswapextension">GitHub</a>
+  </div>
+  <p class="small">Works in Chrome, Edge, Brave and other Chromium browsers on desktop.</p>
+</header>
+
+<section>
+  <h2>Install in a minute</h2>
+  <ol>
+    <li>Download the zip and unzip it to a folder you'll keep. The browser loads the extension from that folder.</li>
+    <li>Go to <code>chrome://extensions</code> (or <code>edge://extensions</code>) and turn on <b>Developer mode</b>.</li>
+    <li>Click <b>Load unpacked</b> and choose the unzipped folder.</li>
+    <li>Pin the red 汉 icon. Its popup shows this week's new words and the settings.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><b>1,104 words, unlocked gradually</b>HSK 3.0 Levels 1–3, most common first. You choose how many unlock each week: 10 to 120.</div>
+    <div class="card"><b>Hover, click, hear</b>Hover a swapped word for its pinyin, meaning and original English. Click it to hear it spoken.</div>
+    <div class="card"><b>Stays out of your way</b>Code, inputs and editable areas are never changed. Pause it per site, and hide words you already know.</div>
+    <div class="card"><b>Dubbing Studio</b>Load a Chinese clip and subtitles, mute the original and voice each line, then compare your take with the original.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Dubbing Studio</h2>
+  <p>The studio is in the extension's popup, and also <a href="studio/">runs right here in your browser</a>, on any computer. Use a 20–60 second scene from a Chinese cartoon with Chinese <code>.srt</code> subtitles. For each line: listen 3–5 times, dub it, then compare.</p>
+</section>
+
+<footer>
+  Word list: <a href="https://github.com/drkameleon/complete-hsk-vocabulary">complete-hsk-vocabulary</a> (MIT). Also see the <a href="https://rshenal10400.github.io/hanzimoviemethod/">Hanzi Memory Palace</a>, a 3D memory palace for the 300 HSK 1 characters.
+</footer>
+</div>
+</body>
+</html>
